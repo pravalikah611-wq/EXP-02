@@ -84,3 +84,4 @@ OUTPUT:
 
 
 # RESULT: 
+Thus,a decentralized crowdfunding platform has been created and succesfully executed
